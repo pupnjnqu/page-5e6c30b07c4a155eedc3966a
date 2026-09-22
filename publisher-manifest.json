@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "0fa30b4c582f389b3f24e422",
+  "owner": "pupnjnqu",
+  "repo": "page-5e6c30b07c4a155eedc3966a",
+  "title": "快塔",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "5e6c30b07c4a155eedc3966a",
+      "a": "快塔",
+      "b": "机场官网线路发布页",
+      "entity": "快塔",
+      "brand": "快塔",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "70925e95bba815b041fa39491a107e40f516f65178dcec54aabf16c23089aedf",
+      "content": {
+        "primary_entity": "快塔",
+        "keyword1": "快塔",
+        "keyword2": "机场官网线路发布页",
+        "content": {
+          "AI_DESCRIPTION": "，快塔提供基础版、旗舰版、团队版三档订阅方案。基础版每月100GB流量、3台设备同时在线，适合手机与笔记本轻度使用；旗舰版每月300GB流量、5台设备同时在线，配备IPLC专线游戏加速优化与原生流媒体解锁；团队版每月1000GB流量、20台设备同时在线，支持企业定制路由与专属客户经理。按年付费更划算，基础版¥150/年、旗舰版¥350/年、团队版¥850/年。选择套餐时先确认同时在线设备数量，再对比流量与线路类型，最后按客户端文档导入订阅即可。",
+          "AI_HERO_SUBTITLE": "多档套餐按需选择",
+          "AI_HERO_INTRO": "快塔面向需要稳定海外线路的用户提供基础版、旗舰版和团队版三档订阅。选套餐主要看三件事：同时在线设备数量、每月流量需求，以及对专线或流媒体解锁是否有更高要求。",
+          "AI_VISUAL_TITLE": "快塔订阅套餐",
+          "AI_HIGHLIGHT_1": "基础版每月100GB、3台设备",
+          "AI_HIGHLIGHT_2": "旗舰版含IPLC专线游戏优化",
+          "AI_HIGHLIGHT_3": "团队版每月1000GB、20台设备",
+          "AI_FEATURES_TITLE": "套餐选择与配置要点",
+          "AI_FEATURES_INTRO": "根据设备与流量需求挑选合适档位，再完成客户端订阅配置。",
+          "AI_FEATURE_TITLE_1": "按设备数量选档",
+          "AI_FEATURE_TEXT_1": "单人手机加电脑选基础版3台设备即可；家庭或小团队多设备并发优先考虑旗舰版5台或团队版20台。",
+          "AI_FEATURE_TITLE_2": "按流量与线路选型",
+          "AI_FEATURE_TEXT_2": "每月100GB适合日常浏览，300GB满足高清流媒体与游戏，1000GB适合多设备共享及企业使用，旗舰版与团队版线路更优。",
+          "AI_FEATURE_TITLE_3": "按周期付费更省",
+          "AI_FEATURE_TEXT_3": "基础版年付¥150、旗舰版年付¥350、团队版年付¥850，长期使用按年付费可减少续费频次。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLIENTS_INTRO": "不同设备对应不同客户端，按系统选择并按文档导入订阅。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_PLANS_INTRO": "三档套餐在流量、设备数与线路等级上逐级提升，可按实际需求对照选择。",
+          "AI_GUIDE_TITLE": "订阅配置三步",
+          "AI_GUIDE_INTRO": "先选套餐，再核对适配要求，最后按客户端文档导入订阅。",
+          "AI_STEP_TITLE_1": "选择套餐",
+          "AI_STEP_TEXT_1": "对照基础版、旗舰版、团队版的流量与设备数，确认适合自己使用场景的档位。",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TEXT_2": "确认常用设备的系统版本与客户端类型，确保能满足订阅导入条件。",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_STEP_TEXT_3": "参照所选客户端的配置文档导入订阅信息，完成后即可在对应设备上使用。",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "快塔三档套餐有什么区别？",
+          "AI_FAQ_ANSWER_1": "基础版每月100GB、3台设备；旗舰版每月300GB、5台设备，含IPLC专线游戏优化与流媒体解锁；团队版每月1000GB、20台设备，支持企业定制路由。",
+          "AI_FAQ_QUESTION_2": "同时在线设备数量怎么计算？",
+          "AI_FAQ_ANSWER_2": "按套餐标注的同时在线数计算，基础版3台、旗舰版5台、团队版20台。超量时部分设备可能无法同时连接，建议按实际设备数选档。",
+          "AI_FAQ_QUESTION_3": "按年付费和按月付费有什么区别？",
+          "AI_FAQ_ANSWER_3": "按年付费更省，基础版¥150/年、旗舰版¥350/年、团队版¥850/年，相比月付可减少续费操作，适合长期稳定使用。",
+          "AI_FAQ_QUESTION_4": "订阅如何导入客户端？",
+          "AI_FAQ_ANSWER_4": "先确认设备对应的客户端类型，再参照客户端配置文档将订阅信息导入。不同客户端操作略有差异，以文档步骤为准即可完成。",
+          "AI_FAQ_QUESTION_5": "旗舰版和团队版适合哪些场景？",
+          "AI_FAQ_ANSWER_5": "旗舰版适合对游戏延迟和流媒体解锁有要求的个人用户；团队版适合多设备共享或需要定制路由的企业用户。",
+          "AI_CLOSING_TITLE": "选对套餐再配置",
+          "AI_CLOSING_TEXT": "先确认设备数量与流量需求，选好档位后按客户端文档导入订阅即可使用快塔。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "ypmu2b.cn",
+    "host": "ypmu2b.cn"
+  },
+  "file_hashes": {
+    "index.html": "e340f4b379961b7fca36d8c34e5301e6c3ce5692490880aecf7af38ef4a54a41",
+    "sitemap.xml": "cefb65f02544678b342fbd60cde132a910eb7c63b94c117fec05b8e5e3c7250a",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "0510c432a773bfc6dba66378b6b940b557bd67ec0077c139a74a32e8237176eb",
+    "robots.txt": "17c9a31d72eee392aed652f2c150945ad1200c2bea101bfceed7ae02d066fc64",
+    "5d2911de0dd9229814d1f4d629d86f78.txt": "4880ed35edcc85d724a2e47b6c01712dde989501d4e3d427f363d8a047036220"
+  },
+  "revision": "6c3ea8db626a5d4e5f77d04cb9bd2fe531f7b121e9a00d1fe522318f00c28539"
+}
